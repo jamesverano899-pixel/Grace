@@ -1,0 +1,377 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  color: black;
+  font-family: "Poppins", sans-serif;
+}
+
+header {
+  display: flex;
+  height: 10vh;
+  background: white;
+  border-bottom: 5px black solid;
+  padding: 20px;
+
+  align-items: center;
+  justify-content: space-between;
+
+  position: sticky;
+  top: 0;
+  z-index: 1;
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  nav {
+    ul {
+      display: flex;
+      list-style: none;
+      gap: 3em;
+
+      a {
+        text-decoration: none;
+        color: black;
+        transition: all 0.3s ease;
+      }
+
+      a:hover {
+        color: #e3e3ff;
+      }
+    }
+  }
+}
+.hero {
+  position: relative;
+  min-height: 100dvh;
+  background-color: #e3e3ff;
+
+  main {
+    position: relative;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    .hello {
+      font-size: 1.2rem;
+      background-color: #e3f2ff;
+      padding: 5px 30px;
+      border-radius: 20px;
+      border: 3px solid black;
+    }
+
+    h2 {
+      font-size: 3rem;
+      text-align: center;
+    }
+
+    .desc {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 1.2rem;
+      color: black;
+      padding: 15px 30px;
+      border-radius: 10px;
+      border: 3px solid black;
+      background: white;
+      margin-top: 30px;
+      transition: 0.3s ease;
+    }
+
+    a:hover {
+      translate: 0 -10px;
+      box-shadow: 0 10px #e3f2ff;
+    }
+  }
+}
+
+.page1 {
+  border-top: 3px solid black;
+  position: relative;
+  min-height: 100dvh;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+
+  .services {
+    padding: 5px 30px;
+    border: 2px solid black;
+    background: #e3f2ff;
+    border-radius: 20px;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  h3 {
+    font-size: 2.3rem;
+    text-align: center;
+    font-weight: 400;
+  }
+
+  .row {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+
+    .block {
+      padding: 20px;
+      width: 40%;
+      height: 250px;
+      border: 2px solid black;
+      border-radius: 20px;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1em;
+    }
+    h4 {
+      font-size: 1.7rem;
+      font-weight: 600;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 2rem;
+    }
+  }
+
+  .strat {
+    background: #e3e3ff;
+  }
+
+  .res {
+    background: #f3ffe2;
+  }
+  .web {
+    background: #fde3f9;
+  }
+  .brand {
+    background: #e3f2ff;
+  }
+}
+
+.page2 {
+  position: relative;
+  min-height: 70dvh;
+  background: #e3e3ff;
+  border-top: 3px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5em;
+
+  .photo {
+    display: grid;
+    place-items: center;
+    height: 50dvh;
+    width: 30%;
+    border: 3px solid black;
+    border-radius: 100%;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    width: 40%;
+
+    .about {
+      width: 20%;
+      padding: 3px 20px;
+      text-align: center;
+      background: #e3f2ff;
+      border: 2px solid black;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    h2 {
+      font-size: 3.5rem;
+    }
+
+    .desc1 {
+      font-size: 1.4rem;
+    }
+
+    .desc,
+    .desc1 {
+      line-height: 2rem;
+    }
+  }
+}
+
+.page3 {
+  position: relative;
+  min-height: 100dvh;
+  border-top: 3px solid black;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3em;
+
+  padding: 70px 0;
+
+  .works {
+    padding: 5px 20px;
+    background: #e3f2ff;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-weight: bold;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+
+  .row {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+
+    .block {
+      width: 40%;
+      height: 500px;
+      display: flex;
+      flex-direction: column;
+      gap: 1em;
+
+      .photo {
+        width: 100%;
+        height: 350px;
+        border: 2px solid black;
+        border-radius: 20px;
+        display: grid;
+        place-items: center;
+      }
+
+      h3 {
+        font-size: 2.5rem;
+      }
+
+      a {
+        text-decoration: none;
+        text-decoration: underline;
+        color: black;
+      }
+    }
+  }
+
+  .see {
+    padding: 20px;
+    background: white;
+    border: 2px solid black;
+    border-radius: 15px;
+
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 10px #e3f2ff;
+    transition: 0.3s ease;
+  }
+
+  .see:hover {
+    translate: 0 -10px;
+    box-shadow: 0 20px #e3f2ff;
+  }
+}
+
+.page4 {
+  position: relative;
+  min-height: 100dvh;
+  background: #e3e3ff;
+  border-top: 3px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3.5em;
+
+  span {
+    background-color: #e3f2ff;
+    padding: 3px 20px;
+    border: 2px solid black;
+    font-weight: 600;
+    border-radius: 20px;
+  }
+
+  h2 {
+    text-align: center;
+    font-size: 2.5rem;
+  }
+
+  .container {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+
+    .block {
+      width: 25%;
+      height: 300px;
+      border: 2px solid black;
+      padding: 20px;
+      border-radius: 20px;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1em;
+    }
+
+    .res {
+      background: #f3ffe2;
+    }
+
+    .concept {
+      background: #fde3f9;
+    }
+
+    .proto {
+      background: #ffedea;
+    }
+  }
+}
+
+footer {
+  position: relative;
+  height: 10vh;
+  border-top: 3px solid black;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+
+  .line {
+    height: 80%;
+    width: 3px;
+    background: #000;
+  }
+}
